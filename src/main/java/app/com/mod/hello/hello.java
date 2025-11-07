@@ -15,6 +15,6 @@ public class hello {
     public static void playerjoinworld(PlayerEvent.@NotNull PlayerLoggedInEvent event){
         Player player = event.getPlayer();
         Level level =   player.level;
-        player.sendMessage(new TextComponent("H,"+player.getDisplayName().getString()+".From"+(level.isClientSide()?"CLIENT":"SERVER"+".")), Util.NIL_UUID);
+        player.sendMessage(new TextComponent("Hi,"+player.getDisplayName().getString()+".From"+(level.isClientSide()?"CLIENT":"SERVER"+".")), Util.NIL_UUID);
     }
 }
