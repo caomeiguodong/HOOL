@@ -6,7 +6,6 @@ import net.minecraft.world.level.Level;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 import org.jetbrains.annotations.NotNull;
 
 @Mod("hellomod")
@@ -16,6 +15,6 @@ public class hello {
     public static void playerjoinworld(PlayerEvent.@NotNull PlayerLoggedInEvent event){
         Player player = event.getPlayer();
         Level level =   player.level;
-        player.sendMessage(new TextComponent("H,"+player.getDisplayName().getString()+".From"+(level.isClientSide()?"CLIENT":"SERVER"+".")), Util.NIL_UUID);
+        player.sendMessage(new TextComponent("Hi,"+player.getDisplayName().getString()+".From"+(level.isClientSide()?"CLIENT":"SERVER"+".")), Util.NIL_UUID);
     }
 }
